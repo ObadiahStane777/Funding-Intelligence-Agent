@@ -1,0 +1,10 @@
+{
+  "news_queries": [
+    "startup funding"
+  ],
+  "news_hl": "en-US",
+  "news_gl": "US",
+  "news_ceid": "US:en",
+  "formd_count": 100,
+  "listening_frequency": "6h"
+}
